@@ -1,0 +1,92 @@
+{
+ "title": "Cara Menyapa Teman Akrab dalam Bahasa Jerman",
+ "description": "Belajar cara menyapa dan berpisah secara santai dalam bahasa Jerman sehari-hari. Siapa teman pertama yang ingin kamu sapa dengan bahasa Jerman?",
+ "hashtags": "#shorts #bahasajerman #belajarbahasajerman #jerman #bahasaasing #kursusbahasajerman",
+ "scenes": [
+  {
+   "setting": "street",
+   "expression": "confused",
+   "action": "talk",
+   "other": "friend",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Bingung sapa teman?",
+   "say": "Kamu mau menyapa teman Jerman secara santai tapi bingung bahasanya?",
+   "huruf_asli": true,
+   "star": "host"
+  },
+  {
+   "setting": "street",
+   "expression": "happy",
+   "action": "point",
+   "other": "none",
+   "other_expression": "happy",
+   "fx": "idea",
+   "prop": "none",
+   "sign": "Hallo!",
+   "caption": "Gunakan Hallo!",
+   "say": "Cukup katakan Hallo untuk menyapa teman akrab kapan saja.",
+   "huruf_asli": true,
+   "star": "host"
+  },
+  {
+   "setting": "office",
+   "expression": "happy",
+   "action": "sit",
+   "other": "friend",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "coffee",
+   "sign": "",
+   "caption": "Hallo, Alex!",
+   "say": "Saat bertemu Alex di kantor, kamu bisa bilang Hallo Alex.",
+   "huruf_asli": true,
+   "star": "host"
+  },
+  {
+   "setting": "office",
+   "expression": "happy",
+   "action": "sit",
+   "other": "boss",
+   "other_expression": "confused",
+   "fx": "fire",
+   "prop": "none",
+   "sign": "",
+   "caption": "Jangan ke bos!",
+   "say": "Jangan pakai Hallo ke bos ya, itu terlalu santai.",
+   "huruf_asli": true,
+   "star": "host"
+  },
+  {
+   "setting": "living room",
+   "expression": "happy",
+   "action": "point",
+   "other": "none",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "Tschüss = ?",
+   "caption": "Apa arti Tschüss?",
+   "say": "Nah, kalau kata Tschüss artinya apa ayo?",
+   "huruf_asli": true,
+   "star": "host"
+  },
+  {
+   "setting": "living room",
+   "expression": "happy",
+   "action": "point",
+   "other": "none",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "Dadah!",
+   "caption": "Artinya: Dadah!",
+   "say": "Jawabannya dadah, karena Tschüss digunakan untuk berpisah secara informal.",
+   "huruf_asli": true,
+   "star": "host"
+  }
+ ],
+ "voice": "Kore"
+}
