@@ -1,0 +1,92 @@
+{
+ "title": "Cara Menyebutkan Nama dalam Bahasa Jerman",
+ "description": "Pelajari cara mudah memperkenalkan namamu sendiri dalam bahasa Jerman dengan pola kalimat yang tepat. Siapa namamu dalam bahasa Jerman?",
+ "hashtags": "#bahasajerman #belajarbahasajerman #jermanpemula #kursusbahasajerman #belajarjerman #deutschlernen #shorts",
+ "scenes": [
+  {
+   "setting": "school",
+   "expression": "confused",
+   "action": "sit",
+   "other": "friend",
+   "other_expression": "confused",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Kenalkan nama dalam Jerman",
+   "say": "Kamu bingung cara memperkenalkan nama dalam bahasa Jerman?",
+   "huruf_asli": true,
+   "star": "host"
+  },
+  {
+   "setting": "school",
+   "expression": "happy",
+   "action": "point",
+   "other": "none",
+   "other_expression": "happy",
+   "fx": "idea",
+   "prop": "none",
+   "sign": "Ich heiße",
+   "caption": "Rumus mudah sebut nama",
+   "say": "Gunakan pola mudah ini: katakan Ich heiße lalu namamu.",
+   "huruf_asli": true,
+   "star": "host"
+  },
+  {
+   "setting": "school",
+   "expression": "happy",
+   "action": "talk",
+   "other": "friend",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "Ich heiße Budi",
+   "caption": "Contoh kalimat perkenalan diri",
+   "say": "Misalnya, Ich heiße Budi artinya nama saya adalah Budi.",
+   "huruf_asli": true,
+   "star": "host"
+  },
+  {
+   "setting": "office",
+   "expression": "shock",
+   "action": "facepalm",
+   "other": "none",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Huruf es tset unik",
+   "say": "Awas keliru, huruf unik di heiße dibaca es, bukan be.",
+   "huruf_asli": true,
+   "star": "host"
+  },
+  {
+   "setting": "office",
+   "expression": "smug",
+   "action": "shrug",
+   "other": "none",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Uji ingatanmu sekarang",
+   "say": "Kuis cepat: lengkapi kalimat perkenalan, Ich titik Siti?",
+   "huruf_asli": true,
+   "star": "host"
+  },
+  {
+   "setting": "office",
+   "expression": "happy",
+   "action": "celebrate",
+   "other": "boss",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "",
+   "caption": "Heiße adalah jawabannya",
+   "say": "Jawabannya heiße, karena kata heiße selalu berpasangan dengan ich!",
+   "huruf_asli": true,
+   "star": "host"
+  }
+ ],
+ "voice": "Kore"
+}
